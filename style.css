@@ -159,7 +159,7 @@ body {
   position: absolute; top: -14px; left: 50%;
   width: 34px; height: 34px; margin-left: -17px;
   display: grid; place-items: center;
-  font-size: 18px;
+  color: var(--c1);
   background: rgba(255,255,255,.1);
   border: 1px solid var(--border);
   border-radius: 50%;
@@ -168,6 +168,19 @@ body {
 }
 .orbit-2 .chip { animation-duration: 16s; animation-delay: -5s; }
 .orbit-3 .chip { animation-duration: 20s; animation-delay: -11s; animation-direction: normal; }
+
+.orbit-2 .chip { color: var(--c3); }
+.orbit-3 .chip { color: var(--c2); }
+
+.icon {
+  width: 18px; height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex-shrink: 0;
+}
 
 @keyframes spin { to { transform: rotate(360deg); } }
 @keyframes breathe {
@@ -271,6 +284,9 @@ h1 {
   opacity: 0;
   animation: rise .7s ease forwards;
 }
+.features li .icon { color: var(--c1); }
+.features li:nth-child(2) .icon { color: var(--c2); }
+.features li:nth-child(3) .icon { color: var(--c3); }
 .features li:nth-child(1) { animation-delay: .6s; }
 .features li:nth-child(2) { animation-delay: .8s; }
 .features li:nth-child(3) { animation-delay: 1s; }
